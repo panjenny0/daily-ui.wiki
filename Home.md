@@ -2,3 +2,6 @@ Welcome! This is a place where I keep track of my progress for the Daily UI Desi
 
 In the README, you can find a log of all my entries.
 
+On the right hand side, I go into more detail about each user interface I designed.
+
+Happy browsing 😄 
