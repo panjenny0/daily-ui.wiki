@@ -1,0 +1,4 @@
+![003-Landing Page](https://user-images.githubusercontent.com/38872354/79082891-6e26ed80-7cf8-11ea-9b45-a9d260e1b903.jpg)
+
+This prompt was a bit challenging. I usually prefer designing for mobile, since the artboard is a lot smaller. I didn't know where to start, so I looked on dribbble for inspiration, and saved a couple of designs I liked. I tried to find a pattern in the visual hierarchy for each UI, and tried to replicate that for my own version of the landing page. Since I'm also working on my portfolio website right now, I thought it would be a good time to design the landing page, so I would know where to start when I start building my site. 
+This didn't turn out too bad! Onto the next one 🤓 
