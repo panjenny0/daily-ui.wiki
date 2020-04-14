@@ -1,3 +1,3 @@
 ![004-Calculator](https://user-images.githubusercontent.com/38872354/79182307-7f492a80-7ddc-11ea-997e-47020c3bd75b.jpg)
 
-Wanted to try something isometric today. This one was actually very challenging, because it was my first time doing this style of illustration. The most difficult thing about this one was making sure that there were no decimal-pixels, and aligning everything. I'm glad that I tried this new style though! This was inspired by [this](https://dribbble.com/shots/5639736-Pricing-Calculator-Ilustration) Dribbble illustration.
+Wanted to try something isometric today. This one was actually very challenging, because it was my first time doing this style of illustration. The most difficult thing about this one was making sure that there were no decimal-pixels, and aligning everything. Today's design was inspired by [this](https://dribbble.com/shots/5639736-Pricing-Calculator-Ilustration) Dribbble illustration.
