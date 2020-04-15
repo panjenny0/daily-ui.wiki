@@ -1,0 +1,5 @@
+![005-AppIcon](https://user-images.githubusercontent.com/38872354/79294983-8daf4900-7ea5-11ea-81a0-4cd2f5eb461f.jpg)
+
+I honestly didn't know what to do for today's prompt, but I still really enjoyed making this one :) 
+I'm trying my best to overcome my perfectionist approach to design. I always think that everything needs to be perfect and that I need to have a *perfect* idea of what I'm doing before starting a prompt - but this isn't the best idea when it comes to getting started. Because of this, I usually spend almost an hour **deciding** what I want to do before starting, which takes up a lot of time. Even after I start, my idea tends to change... so I figured, why not just start with *something*, even if it's not perfect, and isn't 100% realistic for an app? 
+Pretty happy about this one, especially the bright colours. I love bright colours 😍 
